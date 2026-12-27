@@ -34,21 +34,23 @@ Thanks to Ant's Airplanes for the aircraft and its original liveries, and to Jan
 
 Each livery has its own default setup of exterior details. These are applied every time the aircraft is loaded. You can change them for the current flight on the aircraft's tablet, and the tablet's reset button goes back to the livery's defaults.
 
-All liveries share the following. The "Tablet setting" and "Default" columns use the names and values shown on the tablet's Exterior Preferences page:
+The defaults are stored as the last 11 characters of the `Title` in each livery's `aircraft.cfg`, for example `Title="Tiger Moth TIGER-0 01001100000"`. From left to right:
 
-Option                                              | Tablet setting         | Default
-----------------------------------------------------|------------------------|----------------
-Brass leading edge of propeller                     | Propeller edge         | On
-Inner wheel covers                                  | Wheel cover inner      | Off
-Outer wheel covers                                  | Wheel cover outer      | On
-Small covers at the base of the struts and fuselage | *(not on the tablet)*  | Shown
-Tail gear                                           | Tail gear              | Skid
-Air intake                                          | Air intake             | Vintage
-Oil tank                                            | Oil tank               | Straps
-Windy airspeed gauge on left wing strut             | Windy Airspeed gauge   | Show
-Prop spinner                                        | Propeller spinner      | On
+Position | Option (as named on the tablet)                                           | 0                                     | 1                                | CIX Liveries
+:-------:|---------------------------------------------------------------------------|---------------------------------------|----------------------------------|-------------
+1        | Propeller edge (brass leading edge)                                       | On                                    | Off                              | 0 (On)
+2        | Wheel cover inner                                                         | On                                    | Off                              | 1 (Off)
+3        | Wheel cover outer                                                         | On                                    | Off                              | 0 (On)
+4        | Small covers at the base of the struts and fuselage *(not on the tablet)* | Show                                  | Hide                             | 0 (Show)
+5        | Tail gear                                                                 | Wheel                                 | Skid                             | 1 (Skid)
+6        | Air intake                                                                | Modern (tear drop shaped)             | Vintage (round)                  | 1 (Vintage)
+7        | Oil tank                                                                  | Straps                                | No straps                        | 0 (Straps)
+8        | Venturi                                                                   | Australian (higher up on right strut) | English (lower down on fuselage) | *Varies*
+9        | Pitot type                                                                | Australian (straight)                 | English (bends down)             | *Varies*
+10       | Windy Airspeed gauge (on left wing strut)                                 | Show                                  | Hide                             | 0 (Show)
+11       | Propeller spinner                                                         | On                                    | Off                              | 0 (On)
 
-The remaining details differ between liveries (tablet settings **Venturi** and **Pitot type**):
+The venturi and pitot type vary by livery:
 
 Livery  | Venturi    | Pitot type
 --------|------------|-----------
@@ -62,29 +64,6 @@ TIGER-6 | English    | English
 TIGER-7 | Australian | English
 TIGER-8 | Australian | Australian
 TIGER-9 | Australian | Australian
-
-The Australian venturi sits higher up on the right strut; the English one is lower down on the fuselage, mirroring the left side. The Australian pitot is straight; the English one bends down.
-
-<details>
-<summary>How the defaults are set</summary>
-
-The defaults are stored as the last 11 characters of the `Title` in each livery's `aircraft.cfg`, for example `Title="Tiger Moth TIGER-0 01001100000"`. From left to right:
-
-Position | Option                                              | Tablet setting        | 0                                     | 1
-:-------:|-----------------------------------------------------|-----------------------|---------------------------------------|---------------------------------
-1        | Brass leading edge of propeller                     | Propeller edge        | show                                  | hide
-2        | Inner wheel covers                                  | Wheel cover inner     | show                                  | hide
-3        | Outer wheel covers                                  | Wheel cover outer     | show                                  | hide
-4        | Small covers at the base of the struts and fuselage | *(not on the tablet)* | show                                  | hide
-5        | Tail gear                                           | Tail gear             | wheel                                 | skid
-6        | Air intake                                          | Air intake            | modern (tear drop shaped)             | vintage (round)
-7        | Oil tank                                            | Oil tank              | straps                                | no straps
-8        | Venturi                                             | Venturi               | Australian (higher up on right strut) | English (lower down on fuselage)
-9        | Pitot type                                          | Pitot type            | Australian (straight)                 | English (bends down)
-10       | Windy airspeed gauge on left wing strut             | Windy Airspeed gauge  | show                                  | hide
-11       | Prop spinner                                        | Propeller spinner     | show                                  | hide
-
-</details>
 
 ## Aerobatic Smoke
 
